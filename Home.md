@@ -1,0 +1,15 @@
+# Welcome!
+Welcome to the Sample-1 wiki.   Sample-1 is a currency converting application written in Angular with Node.JS on the back end.    This documents the pieces of the product
+
+# Scenarios
+The core scenario:  The user is able to open a web address that displays the current exchange rate for the Cedi in US dollars; and dollars in US cedi's.  
+  Main Scenario:  Open a web page and see the exchange rate.
+
+# Customer
+Our customer is a foreigner, likely from the US, in Ghana who is trying to keep a handle on expenses.
+
+# Architecture
+
+The architecture is a basic web application.  It uses [AngularJS](http://www.angularjs.org) on the front end for rendering and [NodeJS](http://www.nodejs.org) to store and manage information.   The exchange rate information is retrieved from a web service,   [OpenExchangeRates](https://openexchangerates.org/).   
+
+See more in the architecture worksheet 
