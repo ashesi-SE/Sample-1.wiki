@@ -12,4 +12,4 @@ Our customer is a foreigner, likely from the US, in Ghana who is trying to keep 
 
 The architecture is a basic web application.  It uses [AngularJS](http://www.angularjs.org) on the front end for rendering and [NodeJS](http://www.nodejs.org) to store and manage information.   The exchange rate information is retrieved from a web service,   [OpenExchangeRates](https://openexchangerates.org/).   
 
-See more in the architecture worksheet 
+See more in the [architecture worksheet](https://github.com/ashesi-SE/Sample-1/wiki/Architecture-Worksheet) 
