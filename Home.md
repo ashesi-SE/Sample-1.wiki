@@ -3,7 +3,7 @@ Welcome to the Sample-1 wiki.   Sample-1 is a currency converting application wr
 
 # Scenarios
 The core scenario:  The user is able to open a web address that displays the current exchange rate for the Cedi in US dollars; and dollars in US cedi's.  
-  Main Scenario:  Open a web page and see the exchange rate.
+  [Main Scenario](https://github.com/ashesi-SE/Sample-1/wiki/core-scenario---Exchange-Rate-Conversion-from-Cedi-to-Dollar#scenario-overview):  Open a web page and see the exchange rate.
 
 # Customer
 Our customer is a foreigner, likely from the US, in Ghana who is trying to keep a handle on expenses.
