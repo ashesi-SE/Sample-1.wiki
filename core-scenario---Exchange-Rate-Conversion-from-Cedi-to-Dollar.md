@@ -1,4 +1,4 @@
-# Scenario Overviewa
+# Scenario Overview
 This describes the core scenario for the Exchange Rate Conversion from Cedi to Dollar
 
 # Scenario
