@@ -12,4 +12,4 @@ The customer needs to see how much the item would be in dollars.
 ## Payoff
 The customer see the exchange rate
 # Stories
-The detail around this scenario is document in story #1 
+The detail around this scenario is document in story #1  and in issue #3 
