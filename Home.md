@@ -13,3 +13,6 @@ Our customer is a foreigner, likely from the US, in Ghana who is trying to keep 
 The architecture is a basic web application.  It uses [AngularJS](http://www.angularjs.org) on the front end for rendering and [NodeJS](http://www.nodejs.org) to store and manage information.   The exchange rate information is retrieved from a web service,   [OpenExchangeRates](https://openexchangerates.org/).   
 
 See more in the [architecture worksheet](https://github.com/ashesi-SE/Sample-1/wiki/Architecture-Worksheet) 
+
+# Deployment
+Our application is deployed for its beta at heroku.   You can see the current work in progress at http://http://forex-companion.herokuapp.com/.   Read more about our [Deployment Architecture](https://github.com/ashesi-SE/Sample-1/wiki/Deployment-Architecture)
