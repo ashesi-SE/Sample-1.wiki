@@ -1,9 +1,8 @@
 # Welcome!
 Welcome to the Sample-1 wiki.   Sample-1 is a currency converting application written in Angular with Node.JS on the back end.    This documents the pieces of the product
 
-# Scenarios
-The core scenario:  The user is able to open a web address that displays the current exchange rate for the Cedi in US dollars; and dollars in US cedi's.  
-  [Main Scenario](https://github.com/ashesi-SE/Sample-1/wiki/core-scenario---Exchange-Rate-Conversion-from-Cedi-to-Dollar#scenario-overview):  Open a web page and see the exchange rate.
+# Try out the ForEx-Buddy!
+Click here to try the [ForEx-Buddy](http://forexbuddy-31167.onmodulus.net/) hosted on [modulus.io](http:/modulous.io).
 
 # Customer
 Our customer is a foreigner, likely from the US, in Ghana who is trying to keep a handle on expenses.
@@ -15,4 +14,4 @@ The architecture is a basic web application.  It uses [AngularJS](http://www.ang
 See more in the [architecture worksheet](https://github.com/ashesi-SE/Sample-1/wiki/Architecture-Worksheet) 
 
 # Deployment
-Our application is deployed for its beta at heroku.   You can see the current work in progress at http://http://forex-companion.herokuapp.com/.   Read more about our [Deployment Architecture](https://github.com/ashesi-SE/Sample-1/wiki/Deployment-Architecture)
+Our application is deployed for its beta at [modulus.io](http:/modulous.io)..   You can see the current work in progress at http://forexbuddy-31167.onmodulus.net/.   Read more about our [Deployment Architecture](https://github.com/ashesi-SE/Sample-1/wiki/Deployment-Architecture)
