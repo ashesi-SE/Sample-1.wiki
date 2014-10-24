@@ -1,1 +1,2 @@
+This drawing illustrates where we are getting to in the user environment.  It may not be completely up to date with deployed code; but gives a general conceptual overview of how the pieces of the UI fit together.  
 ![drawing in google of user environment](https://docs.google.com/drawings/d/1Nxj70Im06Ok5xLkioaMupEllx3NNpXmAGkF7yNER8ps/pub?w=960&amp;h=720)
