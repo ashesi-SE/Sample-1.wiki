@@ -10,6 +10,6 @@ The customer is at their desk, or at a store where they are looking at a bill or
 ## Problem
 The customer needs to see how much the item would be in dollars.
 ## Payoff
-The customer see the exchange rate
+The customer sees the exchange rate and the price of the item.
 # Stories
-The detail around this scenario is document in story #1  and in issue #3 
+The detail around this scenario is documented in story #1  and in issue #3 in issues.
